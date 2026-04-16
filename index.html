@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    margin: 0;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    color: white;
+    margin-bottom: 20px;
+}
+
+form {
+    max-width: 750px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h3 {
+    color: #764ba2;
+    border-left: 5px solid #667eea;
+    padding-left: 10px;
+}
+
+label {
+    font-weight: bold;
+    color: #333;
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+select:focus {
+    border-color: #667eea;
+    outline: none;
+}
+
+input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.03);
+    background: linear-gradient(135deg, #5a6fd8, #6a3ea0);
+}
+</style>
+</head>
+
+<body>
+
+<h2>Encuesta Sistema de Inventario</h2>
+
+<form id="form">
+
+<!-- ROL -->
+<label>¿Quién eres?</label><br>
+<select name="rol" required>
+    <option value="Propietario">Propietario</option>
+    <option value="Administrador">Administrador</option>
+    <option value="Cocina">Personal de cocina</option>
+</select><br><br>
+
+<!-- SECCIÓN 1 -->
+<h3>1. Problemas actuales</h3>
+
+<label>1. ¿Cómo controla los insumos?</label><br>
+<input type="checkbox" name="p1" value="Cuadernos">Cuadernos<br>
+<input type="checkbox" name="p1" value="Excel">Excel<br>
+<input type="checkbox" name="p1" value="Memoria">Memoria<br><br>
+
+<label>2. ¿Frecuencia de pérdida?</label><br>
+<select name="p2">
+<option>Siempre</option>
+<option>Frecuentemente</option>
+<option>A veces</option>
+<option>Nunca</option>
+</select><br><br>
+
+<label>3. ¿Se terminan insumos?</label><br>
+<select name="p3"><option>Sí</option><option>No</option></select><br><br>
+
+<label>4. ¿Se desperdician?</label><br>
+<select name="p4"><option>Sí</option><option>No</option><option>A veces</option></select><br><br>
+
+<label>5. ¿Información confiable?</label><br>
+<select name="p5"><option>Sí</option><option>No</option><option>A veces</option></select><br><br>
+
+<!-- SECCIÓN 2 -->
+<h3>2. Información necesaria</h3>
+
+<label>6. ¿Qué registrar?</label><br>
+<input type="checkbox" name="p6" value="Nombre">Nombre<br>
+<input type="checkbox" name="p6" value="Cantidad">Cantidad<br>
+<input type="checkbox" name="p6" value="Unidad">Unidad<br>
+<input type="checkbox" name="p6" value="Fecha ingreso">Fecha ingreso<br>
+<input type="checkbox" name="p6" value="Vencimiento">Vencimiento<br><br>
+
+<label>7. ¿Registrar ingresos?</label>
+<select name="p7"><option>Sí</option><option>No</option></select><br><br>
+
+<label>8. ¿Registrar uso?</label>
+<select name="p8"><option>Sí</option><option>No</option></select><br><br>
+
+<label>9. ¿Aviso de escasez?</label>
+<select name="p9"><option>Muy útil</option><option>Útil</option><option>Poco útil</option></select><br><br>
+
+<label>10. ¿Qué ver?</label><br>
+<input type="checkbox" name="p10" value="Disponible">Disponible<br>
+<input type="checkbox" name="p10" value="Por acabarse">Por acabarse<br>
+<input type="checkbox" name="p10" value="Más usados">Más usados<br>
+<input type="checkbox" name="p10" value="Movimientos">Movimientos<br><br>
+
+<!-- SECCIÓN 3 -->
+<h3>3. Sistema</h3>
+
+<label>11. Tipo de sistema</label><br>
+<input type="checkbox" name="p11" value="Simple">Simple<br>
+<input type="checkbox" name="p11" value="Visual">Visual<br>
+<input type="checkbox" name="p11" value="Excel">Tipo Excel<br><br>
+
+<label>12. ¿Fácil de usar?</label>
+<select name="p12"><option>Sí</option><option>No</option></select><br><br>
+
+<label>13. Capacitación</label>
+<select name="p13"><option>Ninguna</option><option>Básica</option><option>Media</option></select><br><br>
+
+<!-- SECCIÓN 4 -->
+<h3>4. Usuarios</h3>
+
+<label>14. ¿Quién lo usará?</label><br>
+<input type="checkbox" name="p14" value="Administrador">Administrador<br>
+<input type="checkbox" name="p14" value="Cocina">Cocina<br>
+<input type="checkbox" name="p14" value="Propietario">Propietario<br><br>
+
+<label>15. ¿Permisos?</label>
+<select name="p15"><option>Sí</option><option>No</option></select><br><br>
+
+<label>16. ¿Disponible siempre?</label>
+<select name="p16"><option>Sí</option><option>No</option></select><br><br>
+
+<!-- SECCIÓN 5 -->
+<h3>5. Opinión</h3>
+
+<label>17. ¿Ayudará sistema?</label>
+<select name="p17"><option>Sí</option><option>No</option></select><br><br>
+
+<label>18. ¿Objetivo?</label><br>
+<input type="checkbox" name="p18" value="Reducir pérdidas">Reducir pérdidas<br>
+<input type="checkbox" name="p18" value="Evitar faltantes">Evitar faltantes<br>
+<input type="checkbox" name="p18" value="Control">Control<br><br>
+
+<label>19. ¿Usaría sistema?</label>
+<select name="p19"><option>Sí</option><option>No</option></select><br><br>
+
+<button type="submit">Enviar</button>
+
+</form>
+<script>
+document.getElementById("form").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    const form = this;
+
+    // VALIDAR SELECTS
+    const selects = form.querySelectorAll("select");
+    for (let select of selects) {
+        if (!select.value) {
+            alert("Debes responder todas las preguntas");
+            return;
+        }
+    }
+
+    // VALIDAR CHECKBOXES (por grupo)
+    const checkboxGroups = {};
+
+    form.querySelectorAll("input[type='checkbox']").forEach(cb => {
+        if (!checkboxGroups[cb.name]) {
+            checkboxGroups[cb.name] = [];
+        }
+        checkboxGroups[cb.name].push(cb);
+    });
+
+    for (let key in checkboxGroups) {
+        let checked = checkboxGroups[key].some(cb => cb.checked);
+        if (!checked) {
+            alert("Debes marcar al menos una opción en todas las preguntas");
+            return;
+        }
+    }
+
+    // SI TODO ESTÁ BIEN → ENVIAR
+    const formData = new FormData(form);
+    let datos = {};
+
+    formData.forEach((value, key) => {
+        if (datos[key]) {
+            if (!Array.isArray(datos[key])) {
+                datos[key] = [datos[key]];
+            }
+            datos[key].push(value);
+        } else {
+            datos[key] = value;
+        }
+    });
+
+    fetch("/enviar", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify(datos)
+    })
+    .then(res => res.text())
+    .then(msg => alert(msg))
+    .catch(err => alert("Error al enviar"));
+});
+</script>
+</body>
+</html>
